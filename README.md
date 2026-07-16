@@ -110,51 +110,6 @@ Provides patient-level information with interactive filtering.
 
 ---
 
-## 📂 Project Structure
-
-```
-Hospital-Emergency-Room-Dashboard/
-│
-├── README.md
-├── Documents/
-│   ├── Business_Requirements_Document.docx
-│   ├── Functional_Requirements_Document.docx
-│   └── Data_Dictionary.xlsx
-│
-├── Dashboard/
-│   └── Hospital_Emergency_Room_Dashboard.pbix
-│
-├── Dataset/
-│   └── Hospital_ER_Data.csv
-│
-└── Screenshots/
-    ├── Monthly_View.png
-    ├── Executive_Dashboard.png
-    └── Patient_Details.png
-```
-
----
-
-## 📷 Dashboard Preview
-
-### Monthly View
-
-> *(Insert Screenshot Here)*
-
----
-
-### Executive Dashboard
-
-> *(Insert Screenshot Here)*
-
----
-
-### Patient Details
-
-> *(Insert Screenshot Here)*
-
----
-
 ## 📖 Project Documentation
 
 This repository also includes:
